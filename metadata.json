@@ -1,0 +1,6 @@
+{
+  "name": "Sales & Revenue Dashboard",
+  "description": "An interactive, full-stack dashboard for analyzing, visualizing, and filtering sales & revenue transactions, complete with an AI Financial Analyst powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
